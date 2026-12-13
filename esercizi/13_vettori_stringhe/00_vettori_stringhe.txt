@@ -1,0 +1,199 @@
+1. 
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che 
+	- riceve in ingresso un vettore di stringhe;
+	- conta il numero di stringhe che iniziano con una lettera maiuscola (isupper) e 
+	  finiscono con una minuscola (islower);
+	- restituisce tale numero;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che conta le stringhe;
+	- visualizza "... stringhe iniziano con maiuscola e terminano con minuscola".  
+
+
+
+2. 
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe, una parola e due parametri (p1, p2);
+	- ricerca la parola nel vettore (strcmp) e memorizza in p1 e p2 gli indici della prima e ultima 
+ 	  occorrenza rispettivamente (-1,-1 se assente);
+	- non restituisce niente;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca le prime due funzioni;
+	- chiede all'utente la parola da cercare;
+	- invoca la funzione di ricerca;
+	- visualizza "la prima occorrenzza di ... ha indice ... l'ultima occorrenza di ... ha indice ..." 
+	  oppure "l'unica occorrenzza di ... ha indice ..." oppure "... non e' presente". 
+
+
+
+3.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- calcola il massimo tra le lunghezze delle stringhe (strlen);
+	- restituisce tale massimo;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che calcola la lunghezza massima;
+	- visualizza "la lunghezza massima e' ...".
+
+
+
+4.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che 
+	- riceve in ingresso un vettore di stringhe;
+	- carica la prima stringa da tastiera;
+	- carica il resto del vettore incrementando ripetutamente l'ultimo carattere della prima stringa;
+	  ESEMPIO: ciao ciap ciaq ciar cias ciat
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che visualizza vettore.
+
+
+
+5.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe e una stringa (s);
+	- concatena le stringhe nel vettore all'interno di s (strcat);
+	  ESEMPIO 	vettore: ciao, come stai?    --->    s: ciao,comestai?
+	- non restituisce niente;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che concatena le stringhe del vettore;
+	- visualizza la stringa risultante. 
+
+
+
+6.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe e due parametri (p1, p2);
+	- memorizza in p1 la quantità di maiuscole (isupper) e in p2 la quantità di minuscole (islower)
+	  presenti complessivamente nel vettore;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che conta maiuscole e minuscole; 
+	- visualizza "il vettore contiene ... maiuscole e ... minuscole". 
+
+
+
+7.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- restituisce 1 se le stringhe sono ordinate alfabeticamente (strcmp);
+	- altrimenti restituisce 0;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che controlla l'ordine delle stringhe;
+	- visualizza "le stringhe sono ordinate" oppure "le stringhe non sono ordinate". 
+
+
+
+8. 
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso due vettori di stringhe (v1, v2);
+	- copia le stringhe da v1 a v2, omettendo le stringhe ripetute;
+	  ESEMPIO: ciao buongiorno ciao buonasera ciao buonanotte ---> ciao buongiorno buonasera buonanotte
+	- completa v2 inserendo delle stringhe vuote;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara due vettori di stringhe con la stessa dimensione;
+	- invoca la funzione per caricare il primo vettore;
+	- invoca la funzione per copiare le stringhe dal primo vettore al secondo vettore;
+	- invoca la funzione per visualizzare il secondo vettore.
+
+
+
+9.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- converte tutte le lettere maiuscole (isupper) presenti nel vettore in lettere minuscole (tolower);
+	- non restituisce niente;
+- la funzione main che
+	- dichiara un vettore di stringhe;
+	- invoca la funzione per caricare il vettore;
+	- invoca la funzione che converte le lettere maiuscole in minuscole;
+	- invoca la funzione per visualizzare il vettore. 
+
+
+
+10.
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- restituisce 1 se il vettore contiene solo lettere minuscole (islower);
+	- altrimenti restituisce 0;
+- la funzione main che
+	- dichiara un vettore di stringhe;
+	- invoca la funzione per caricare il vettore;
+	- invoca la funzione per controllare se contiene solo minuscole;
+	- visualizza "contiene solo minuscole" oppure "non contiene solo minuscole".
+
