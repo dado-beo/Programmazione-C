@@ -1,0 +1,189 @@
+GESTIRE VETTORI, MATRICI, STRINGHE E VETTORI DI STRINGHE TRAMITE L'ARITMETICA DEI PUNTATORI.
+
+
+
+1. (SERIE 9, n. 3) 
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore;
+	- chiede all'utente di inserire i valori nel vettore;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore;
+	- restituisce 1 se i valori nel vettore sono tutti uguali, 0 altrimenti;
+- la funzione main che
+	- dichiara il vettore;
+	- invoca la funzione per caricare il vettore;
+	- invoca la funzione per verificare se i valori del vettore sono tutti uguali;
+	- visualizza "valori uguali" oppure "valori diversi".
+
+
+
+2. (SERIE 9, n. 4)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore;
+	- chiede all'utente di inserire i valori nel vettore;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore;
+	- restituisce 1 se i valori nel vettore sono ordinati in modo crescente, 0 altrimenti;
+- la funzione main che
+	- dichiara il vettore;
+	- invoca la funzione per caricare il vettore;
+	- invoca la funzione per verificare l'ordine crescente del vettore;
+	- visualizza "il vettore e' ordinato" oppure "il vettore non e' ordinato".
+
+
+
+3. (SERIE 10, n. 3)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso una matrice;
+	- chiede all'utente di inserire i valori della prima riga di una matrice;
+	- carica automaticamente le altre righe in modo che i valori su una riga siano i successivi 
+	  dei valori sulla riga precedente;
+		ESEMPIO:
+		3	2	5
+		4	3	6
+		5	4	7
+	- non restiuisce niente;
+- una funzione che
+	- riceve in ingresso una matrice;
+	- visualizza indici e valori della matrice;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara la matrice;
+	- invoca la funzione per caricare la matrice;
+	- invoca la funzione per visualizzare la matrice.
+
+
+
+4. (SERIE 10, n. 8)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso una matrice;	
+	- chiede all'utente di inserire i valori della matrice da tastiera;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso una matrice;
+	- restituisce 1 se i valori della matrice ordinati in modo crescente, riga per riga;
+	- altrimenti restituisce 0;
+- la funzione main che
+	- dichiara la matrice;
+	- invoca la funzione per caricare la matrice;
+	- invoca la funzione per controllare se i valori sono ordinati;
+	- visualizza "i valori sono ordinati" oppure "i valori non sono ordinati".
+
+
+
+5. (SERIE 12, n. 1).
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso una stringa;
+	- se la dimensione del vettore di caratteri lo consente, aggiunge un punto all'inizio e 
+	  alla fine della parola;
+	  ESEMPIO: ciao ---> .ciao.
+	- restituisce 1 se i punti sono stati aggiunti, 0 altrimenti;
+- la funzione main che
+	- dichiara una stringa;
+	- chiede all'utente di inserire una stringa;
+	- invoca la funzione che aggiunge i punti alla stringa;
+	- visualizza "la stringa aggiornata e' ..." oppure "la stringa non e' stata aggiornata".
+
+
+
+6. (SERIE 12, n. 2)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso una stringa;
+	- se la stringa contiene almeno due caratteri, rimuove il primo e l'ultimo carattere della stringa;
+	  ESEMPIO: ciao ---> ia
+	- restituisce 1 se i caratteri sono stati rimossi, 0 altrimenti;
+- la funzione main che
+	- dichiara una stringa;
+	- chiede all'utente di inserire una stringa;
+	- invoca la funzione che rimuove i caratteri dalla stringa;
+	- visualizza "la stringa aggiornata e' ..." oppure "la stringa e' vuota" oppure "la stringa non e' stata
+	  aggiornata".
+
+
+
+7. (SERIE 13, n. 1)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che 
+	- riceve in ingresso un vettore di stringhe;
+	- conta il numero di stringhe che iniziano con una lettera maiuscola (isupper) e 
+	  finiscono con una minuscola (islower);
+	- restituisce tale numero;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che conta le stringhe;
+	- visualizza "... stringhe iniziano con maiuscola e terminano con minuscola".
+
+
+
+8. (SERIE 13, n. 4)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che 
+	- riceve in ingresso un vettore di stringhe;
+	- carica la prima stringa da tastiera;
+	- carica il resto del vettore incrementando ripetutamente l'ultimo carattere della prima stringa;
+	  ESEMPIO: ciao ciap ciaq ciar cias ciat
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che visualizza vettore.
+
+
+
+9. (SERIE 13, n. 7)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- restituisce 1 se le stringhe sono ordinate alfabeticamente (strcmp);
+	- altrimenti restituisce 0;
+- la funzione main che
+	- dichiara il vettore di stringhe;
+	- invoca la funzione che carica il vettore;
+	- invoca la funzione che controlla l'ordine delle stringhe;
+	- visualizza "le stringhe sono ordinate" oppure "le stringhe non sono ordinate". 
+
+
+
+10. (SERIE 13, n. 8)
+Scrivere un programma organizzato nelle seguenti funzioni:
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- carica il vettore di stringhe da tastiera, una per volta;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso un vettore di stringhe;
+	- visualizza indici e stringhe all'interno del vettore di stringhe;
+	- non restituisce niente;
+- una funzione che
+	- riceve in ingresso due vettori di stringhe (v1, v2);
+	- copia le stringhe da v1 a v2, omettendo le stringhe ripetute;
+	  ESEMPIO: ciao buongiorno ciao buonasera ciao buonanotte ---> ciao buongiorno buonasera buonanotte
+	- completa v2 inserendo delle stringhe vuote;
+	- non restituisce niente;
+- la funzione main che
+	- dichiara due vettori di stringhe con la stessa dimensione;
+	- invoca la funzione per caricare il primo vettore;
+	- invoca la funzione per copiare le stringhe dal primo vettore al secondo vettore;
+	- invoca la funzione per visualizzare il secondo vettore.
+
